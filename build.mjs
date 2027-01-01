@@ -87,3 +87,4 @@ export function compile(scene, directory = '.') {
     end = c.end
   }
   const clips = audio.map(c => {
+    fields(c, ['at','gain',...('file' in c ? ['file'] : ['frequency','length'])])
