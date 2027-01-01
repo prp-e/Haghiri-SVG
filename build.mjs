@@ -66,3 +66,4 @@ export function compile(scene, directory = '.') {
       if (v === undefined && ['strokeWidth','size','anchor'].includes(key)) continue
       if (v === undefined && key === 'rx' && type === 'rect') continue
       if (key === 'd') check(typeof v === 'string' && /^[Mm][MmZzLlHhVvCcSsQqTtAaEe0-9.,+\s-]+$/.test(v), 'Invalid path')
+      else if (key === 'anchor') check(['start','middle','end'].includes(v), 'Invalid anchor')
