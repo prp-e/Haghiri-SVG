@@ -50,3 +50,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
     }
     createOscillator() {
       return {frequency:{}, connect(node){ return node }, start(t){ starts.push(t) },stop(){}}
+    }
