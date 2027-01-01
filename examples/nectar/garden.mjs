@@ -106,3 +106,4 @@ function butterfly(red){
   const rest=red?.16+.62*(.5+.5*sin(10*t))**3:
    .045+.61*flick(.255,.132)+.22*flick(1.72,.14)+.41*flick(2.97,.145)+.045*sin(5*t)
   return rest*(1-takeoff)+(.29+.62*beat)*takeoff
+ }
