@@ -59,3 +59,4 @@ export function compile(scene, directory = '.') {
     const id = tracks.push(track) - 1
     const tag = type === 'group' ? 'g' : type
     let attrs = ' id="layer' + id + '"'
+    for (const key of ['fill','stroke']) if (key in layer) attrs += ' ' + key + '="' + color(layer[key]) + '"'
