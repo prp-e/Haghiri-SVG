@@ -2,3 +2,4 @@
 import {writeFileSync} from 'node:fs'
 const {sin,cos,PI,exp}=Math, tau=2*PI
 let seed=88189
+function rand(){seed=seed*16807%2147483647;return seed/2147483647}
