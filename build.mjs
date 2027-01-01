@@ -23,3 +23,4 @@ function color(value) {
   return value
 }
 
+const geometry = {
