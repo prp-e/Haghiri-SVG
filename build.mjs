@@ -28,3 +28,4 @@ const geometry = {
   path: ['d'], text: ['text','size','anchor'], line: ['x2','y2']
 }
 const motion = ['x','y','rotate','scale','scaleX','scaleY','opacity']
+
