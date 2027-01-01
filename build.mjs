@@ -62,3 +62,4 @@ export function compile(scene, directory = '.') {
     for (const key of ['fill','stroke']) if (key in layer) attrs += ' ' + key + '="' + color(layer[key]) + '"'
     for (const key of [...geometry[type],'strokeWidth']) {
       const v = layer[key]
+      if (key === 'text') continue
