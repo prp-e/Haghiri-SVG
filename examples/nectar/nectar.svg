@@ -55,3 +55,4 @@
         return
       }
       context ??= new AudioContext()
+      await context.resume()
