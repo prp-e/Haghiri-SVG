@@ -21,3 +21,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 | circle | r |
 | ellipse | rx, ry |
 | rect | width, height, optional rx |
+| line | x2, y2 from the origin |
