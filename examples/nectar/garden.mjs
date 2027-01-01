@@ -126,3 +126,4 @@ function butterfly(red){
   rotate:track(t=>30+9*sin(t*3)+15*drift(t))
  }:{
   scale:1.94,
+  x:track(t=>736+20*sin(2.8*t)-60*exp(-(((t-1.75)/.21)**2))-125*smooth((t-3.55)/.94)-482*rise(t)),
