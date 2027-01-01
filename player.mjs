@@ -4,3 +4,4 @@ export function player({duration,tracks,clips,captions}) {
   const nodes = tracks.map((_,i) => get('layer'+i))
   const button = get('control')
   const label = get('label')
+  let context, origin, state = 'Play'
