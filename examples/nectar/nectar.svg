@@ -88,3 +88,4 @@
       console.error(error)
       await context?.close()
       context = null
+      display('Retry audio')
