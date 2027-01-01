@@ -104,3 +104,4 @@ function butterfly(red){
   const takeoff=smooth((t-(red?3.42:3.83))/.59)
   const beat=.5+.5*cos(tau*(red?3.7:3.25)*t+(red?1.5:0))
   const rest=red?.16+.62*(.5+.5*sin(10*t))**3:
+   .045+.61*flick(.255,.132)+.22*flick(1.72,.14)+.41*flick(2.97,.145)+.045*sin(5*t)
