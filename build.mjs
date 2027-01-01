@@ -30,3 +30,4 @@ const geometry = {
 const motion = ['x','y','rotate','scale','scaleX','scaleY','opacity']
 
 export function compile(scene, directory = '.') {
+  fields(scene, ['title','width','height','duration','background','layers','audio','captions'])
