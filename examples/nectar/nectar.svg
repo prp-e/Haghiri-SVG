@@ -19,3 +19,4 @@
     label.textContent = name
     button.setAttribute('aria-label',name)
   }
+  function paint(t) {
