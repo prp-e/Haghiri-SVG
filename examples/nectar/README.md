@@ -11,3 +11,4 @@ Run these commands from the repository root with Node.js 20 or newer. The compil
 ```sh
 node build.mjs examples/nectar/nectar.json preview.svg
 ```
+
