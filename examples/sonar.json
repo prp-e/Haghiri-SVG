@@ -25,3 +25,4 @@
         {"type":"circle","r":10,"scale":[[3,1],[4,4]],"strokeWidth":1.4}
       ]}
     ]},
+    {"type":"line","x":42,"y":496,"x2":876,"y2":0,"stroke":"#21505a","strokeWidth":2},
