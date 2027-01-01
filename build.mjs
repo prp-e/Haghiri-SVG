@@ -76,3 +76,4 @@ export function compile(scene, directory = '.') {
       check(Array.isArray(layer.children), 'Expected group children')
       inner = layer.children.map(draw).join('')
     }
+    return '<' + tag + attrs + '>' + inner + '</' + tag + '>'
