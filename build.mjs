@@ -12,3 +12,4 @@ function fields(obj, allowed) {
   check(obj && typeof obj === 'object' && !Array.isArray(obj), 'Expected an object')
   for (const key of Object.keys(obj)) check(allowed.includes(key), 'Unknown field ' + key)
 }
+
