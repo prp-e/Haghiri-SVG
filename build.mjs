@@ -48,3 +48,4 @@ export function compile(scene, directory = '.') {
       let previous = -1
       check(frames.length, 'Empty track')
       for (const pair of frames) {
+        check(Array.isArray(pair) && pair.length === 2, 'Expected [seconds,value]')
