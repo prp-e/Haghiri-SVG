@@ -9,3 +9,4 @@ export function player({duration,tracks,clips,captions}) {
     state = name
     label.textContent = name
     button.setAttribute('aria-label',name)
+  }
