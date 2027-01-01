@@ -45,3 +45,4 @@ for(const [x,y,s] of [[385,153,1.06],[501,56,1.22],[625,105,1],[744,22,1.03],[82
 }
 const plant=group([ink('M-180 130Q-33 27 0 0Q30 -130 75 -344','#73964b',13),...branches,...flowers],{x:622,y:652,rotate:track(t=>1.35*sin(t*3.2)+.6*sin(t*5))})
 const dark='#111719', cream='#ebd5ac'
+function fore(red){
