@@ -82,3 +82,4 @@ export function player({duration,tracks,clips,captions}) {
       display('Retry audio')
     }
   }
+  button.addEventListener('click',activate)
