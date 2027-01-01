@@ -86,3 +86,4 @@
       tick()
     } catch (error) {
       console.error(error)
+      await context?.close()
