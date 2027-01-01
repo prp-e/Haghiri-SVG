@@ -7,3 +7,4 @@ import {player} from './player.mjs'
 function check(ok, message) {
   if (!ok) throw new Error(message)
 }
+
