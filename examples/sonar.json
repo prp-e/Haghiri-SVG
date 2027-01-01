@@ -7,3 +7,4 @@
     {"type":"text","x":918,"y":54,"anchor":"end","size":16,"fill":"#90ead7","text":"NORTH ATLANTIC"},
     {"type":"group","x":480,"y":246,"stroke":"#21505a","fill":"none","children":[
       {"type":"circle","r":185},
+      {"type":"circle","r":140},
