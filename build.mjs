@@ -54,3 +54,4 @@ export function compile(scene, directory = '.') {
         if (key === 'opacity') check(v >= 0 && v <= 1, 'Invalid opacity')
         previous = t
       }
+      track[key] = frames
