@@ -27,3 +27,4 @@ export function player({duration,tracks,clips,captions}) {
       nodes[i].setAttribute('opacity',sample('opacity',1))
     })
     get('caption').textContent = captions.find(c => t >= c.start && t < c.end)?.text ?? ''
+  }
