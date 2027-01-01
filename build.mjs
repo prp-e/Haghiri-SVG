@@ -95,3 +95,4 @@ export function compile(scene, directory = '.') {
       check(typeof c.file === 'string' && !isAbsolute(c.file) && /\.wav$/i.test(c.file), 'Expected relative WAV path')
       const file = realpathSync(resolve(base,c.file))
       const rel = relative(base,file)
+      check(!rel.startsWith('..') && !isAbsolute(rel), 'WAV outside scene directory')
