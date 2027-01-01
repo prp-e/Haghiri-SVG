@@ -51,3 +51,4 @@ export function compile(scene, directory = '.') {
         check(Array.isArray(pair) && pair.length === 2, 'Expected [seconds,value]')
         const [t,v] = pair
         check(within(t) && t > previous && Number.isFinite(v), 'Invalid keyframe for ' + key)
+        if (key === 'opacity') check(v >= 0 && v <= 1, 'Invalid opacity')
