@@ -28,3 +28,4 @@ export function player({duration,tracks,clips,captions}) {
     })
     get('caption').textContent = captions.find(c => t >= c.start && t < c.end)?.text ?? ''
   }
+  function tick() {
