@@ -40,3 +40,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0â
     {"frequency":840,"at":1,"length":0.4,"gain":0.1}
   ],
   "captions": [{"start":0,"end":1.5,"text":"First contact"}]
+}
