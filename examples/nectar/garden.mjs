@@ -109,3 +109,4 @@ function butterfly(red){
  }
  for(const back of [true,false])for(const s of [-1,1]){
   const phase=t=>fold(t-(back?.048:0)+s*.006)
+  const wing=back?hind(red):fore(red)
