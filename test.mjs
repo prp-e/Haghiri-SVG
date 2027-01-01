@@ -41,3 +41,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
     return nodes.get(id)
   }}
   let frame, clock
+  const starts = []
