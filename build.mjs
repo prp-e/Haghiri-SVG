@@ -26,3 +26,4 @@ function color(value) {
 const geometry = {
   group: [], rect: ['width','height','rx'], circle: ['r'], ellipse: ['rx','ry'],
   path: ['d'], text: ['text','size','anchor'], line: ['x2','y2']
+}
