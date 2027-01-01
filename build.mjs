@@ -115,3 +115,4 @@ export function compile(scene, directory = '.') {
 <text id="label" x="83" y="22" font-size="16" fill="white" text-anchor="middle">Play</text>
 </g>
 <script><![CDATA[
+(${player})(${config})
