@@ -66,3 +66,4 @@ export function player({duration,tracks,clips,captions}) {
             source.frequency.value = c.frequency
             level.gain.setValueAtTime(0,start)
             level.gain.linearRampToValueAtTime(c.gain,start+Math.min(.008,c.length/2))
+            level.gain.exponentialRampToValueAtTime(.00001,start+c.length)
