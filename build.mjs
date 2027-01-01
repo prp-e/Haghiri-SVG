@@ -98,3 +98,4 @@ export function compile(scene, directory = '.') {
       check(!rel.startsWith('..') && !isAbsolute(rel), 'WAV outside scene directory')
       const data = readFileSync(file)
       check(data.toString('ascii',0,4) === 'RIFF' && data.toString('ascii',8,12) === 'WAVE', 'Invalid WAV header')
+      return {at,gain,data:data.toString('base64')}
