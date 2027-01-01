@@ -13,3 +13,4 @@ const smooth=x=>x<=0?0:x>=1?1:x*x*(3-2*x)
 const forest=[]
 function leaf(x,y,angle,size,color){
  const detail=[
+ path('M0 0Q-28 -77 27 -182Q61 -244 102 -301Q149 -153 97 -81Q68 -29 0 0Z',color),
