@@ -100,3 +100,4 @@ function body(){
 function butterfly(red){
  const parts=[]
  function fold(t){
+  const flick=(center,spread)=>exp(-(((t-center)/spread)**2))
