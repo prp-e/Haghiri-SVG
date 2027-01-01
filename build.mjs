@@ -18,3 +18,4 @@ function escape(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;').replaceAll('>', '&gt;')
 }
 
+function color(value) {
