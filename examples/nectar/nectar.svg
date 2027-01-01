@@ -16,3 +16,4 @@
   let context, origin, state = 'Play'
   function display(name) {
     state = name
+    label.textContent = name
