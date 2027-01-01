@@ -108,3 +108,4 @@ export function compile(scene, directory = '.') {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="sans-serif">
 <title>${escape(scene.title ?? 'Haghiri SVG')}</title>
 <rect width="100%" height="100%" fill="${color(scene.background ?? '#ffffff')}"/>
+<g stroke-linecap="round" stroke-linejoin="round">${art}</g>
