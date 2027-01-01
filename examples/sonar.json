@@ -13,3 +13,4 @@
       {"type":"path","d":"M-203 0H203 M0 -203V203 M-130 -130L130 130 M130 -130L-130 130"},
       {"type":"group","rotate":[[0,-90],[4,270]],"children":[
         {"type":"path","d":"M0 0L160 -92A185 185 0 0 1 185 0Z","fill":"#54d9bc","stroke":"none","opacity":0.14},
+        {"type":"line","x2":185,"y2":0,"stroke":"#81ffd6","strokeWidth":3}
