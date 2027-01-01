@@ -48,3 +48,4 @@ export function player({duration,tracks,clips,captions}) {
       context ??= new AudioContext()
       await context.resume()
       if (before !== 'Resume') {
+        await Promise.all(clips.map(async c => {
