@@ -11,3 +11,4 @@ export function player({duration,tracks,clips,captions}) {
     button.setAttribute('aria-label',name)
   }
   function paint(t) {
+    tracks.forEach((track,i) => {
