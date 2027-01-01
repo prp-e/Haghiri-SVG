@@ -39,3 +39,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
       addEventListener(k,v) { this[k] = v }
     })
     return nodes.get(id)
+  }}
