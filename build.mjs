@@ -1,3 +1,4 @@
 import {readFileSync, writeFileSync} from 'node:fs'
 import {dirname, resolve, relative, isAbsolute} from 'node:path'
 import {realpathSync} from 'node:fs'
+import {pathToFileURL} from 'node:url'
