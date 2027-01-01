@@ -93,3 +93,4 @@ function body(){
  a.push(oval(0,23,28,54,'#0b1113'),oval(0,-24,24,24,dark),oval(0,12,10,36,'#1b2423'))
  for(const s of [-1,1]){
   a.push(oval(s*19,-27,8,13,'#050909',s*10),oval(s*20,-31,3.3,5,'#48524a'))
+  for(let j=0;j<4;j++)a.push(oval(s*(13+4*sin(j)),-3+j*16,2.4,5,cream,s*-18))
