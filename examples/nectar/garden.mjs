@@ -17,3 +17,4 @@ function leaf(x,y,angle,size,color){
  path('M0 0Q79 -135 102 -301Q149 -153 97 -81Q68 -29 0 0Z','#092e25',{opacity:.29}),
  ink('M-13 26Q64 -94 102 -298 M21 -36Q40 -62 96 -75 M43 -83Q75 -114 113 -129 M61 -130Q76 -155 114 -189 M27 -51Q16 -68 8 -117 M49 -100Q36 -136 43 -193 M73 -176L70 -230','#b7ce94',1.7,.24)]
  forest.push(group(detail,{x,y,scale:size,rotate:angle}))
+}
