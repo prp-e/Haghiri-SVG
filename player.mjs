@@ -87,3 +87,4 @@ export function player({duration,tracks,clips,captions}) {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault()
       if (!event.repeat) activate()
+    }
