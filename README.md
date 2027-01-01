@@ -22,3 +22,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 | ellipse | rx, ry |
 | rect | width, height, optional rx |
 | line | x2, y2 from the origin |
+| path | d string starting with M or m |
