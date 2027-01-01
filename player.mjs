@@ -15,3 +15,4 @@ export function player({duration,tracks,clips,captions}) {
       function sample(key, fallback = 0) {
         const frames = track[key]
         if (!frames) return fallback
+        const j = frames.findIndex(([time]) => time >= t)
