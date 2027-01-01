@@ -101,3 +101,4 @@ function butterfly(red){
  const parts=[]
  function fold(t){
   const flick=(center,spread)=>exp(-(((t-center)/spread)**2))
+  const takeoff=smooth((t-(red?3.42:3.83))/.59)
