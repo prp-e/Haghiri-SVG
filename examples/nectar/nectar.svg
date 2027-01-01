@@ -84,3 +84,4 @@
       }
       display('Pause')
       tick()
+    } catch (error) {
