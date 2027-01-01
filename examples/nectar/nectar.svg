@@ -44,3 +44,4 @@
     if (t >= duration) display('Replay')
     else requestAnimationFrame(tick)
   }
+  async function activate() {
