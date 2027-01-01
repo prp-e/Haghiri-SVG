@@ -82,3 +82,4 @@ export function compile(scene, directory = '.') {
   let end = 0
   for (const c of captions) {
     fields(c,['start','end','text'])
+    check(within(c.start) && within(c.end) && c.start >= end && c.end > c.start, 'Invalid or overlapping captions')
