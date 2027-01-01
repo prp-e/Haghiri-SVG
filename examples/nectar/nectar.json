@@ -1900,3 +1900,4 @@
           "rotate": -115,
           "children": [
             {
+              "type": "path",
