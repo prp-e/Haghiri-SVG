@@ -24,3 +24,4 @@ export function player({duration,tracks,clips,captions}) {
       const s = sample('scale',1)
       const transform = 'translate('+sample('x')+' '+sample('y')+') rotate('+sample('rotate')+') scale('+s*sample('scaleX',1)+' '+s*sample('scaleY',1)+')'
       nodes[i].setAttribute('transform',transform)
+      nodes[i].setAttribute('opacity',sample('opacity',1))
