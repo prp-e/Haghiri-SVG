@@ -51,3 +51,4 @@ An audio cue takes either file or frequency in Hz (20–20000) with a positive l
 
 The player schedules sound against AudioContext.currentTime. Each frame samples the same clock, so dropped frames skip ahead. Pausing suspends the context. The output contains JavaScript and is intended for standalone playback. This is an independent scene compiler inspired by [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG). It does not generate imagery from prompts or implement the Qwen audio codec.
 
+[Companion Codex skill](https://github.com/prp-e/Haghiri-SVG-Skill) · [MIT license](LICENSE)
