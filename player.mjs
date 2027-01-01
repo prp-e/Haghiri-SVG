@@ -44,3 +44,4 @@ export function player({duration,tracks,clips,captions}) {
         await context.suspend()
         display('Resume')
         return
+      }
