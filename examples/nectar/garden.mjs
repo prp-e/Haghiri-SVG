@@ -122,3 +122,4 @@ function butterfly(red){
  const props=red?{
   scale:1.04,
   x:track(t=>1190+32*sin(4*t)-61*sin(1.7*t)+245*drift(t)),
+  y:track(t=>257-36*cos(4*t)-22*sin(2*t)-648*drift(t)),
