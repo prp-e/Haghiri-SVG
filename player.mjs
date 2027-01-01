@@ -40,3 +40,4 @@ export function player({duration,tracks,clips,captions}) {
     const before = state
     display('Loading')
     try {
+      if (before === 'Pause') {
