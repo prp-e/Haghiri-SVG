@@ -43,3 +43,4 @@ export function compile(scene, directory = '.') {
     fields(layer, ['type','fill','stroke','strokeWidth',...motion,...geometry[type],...(type === 'group' ? ['children'] : [])])
     const track = {}
     for (const key of motion) {
+      if (layer[key] === undefined) continue
