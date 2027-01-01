@@ -32,3 +32,4 @@ export function player({duration,tracks,clips,captions}) {
     if (state !== 'Pause') return
     const t = Math.max(0,context.currentTime-origin)
     paint(Math.min(t,duration))
+    if (t >= duration) display('Replay')
