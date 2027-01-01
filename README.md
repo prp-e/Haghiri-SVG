@@ -26,3 +26,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 | text | text string, optional size and anchor (start, middle or end) |
 
 Use fill, stroke and strokeWidth for styling. Colors accept three or six hexadecimal digits after #, or none. SVG defaults apply, so specify a stroke on lines. Fonts use the browser's sans-serif family. Use trusted local scenes and valid SVG path geometry. The compiler checks the path alphabet but does not implement the entire path grammar.
+
