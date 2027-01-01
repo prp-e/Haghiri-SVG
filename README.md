@@ -36,3 +36,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0â
 ```json
 {
   "audio": [
+    {"file":"voice.wav","at":0,"gain":0.8},
