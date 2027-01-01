@@ -8,3 +8,4 @@ function check(ok, message) {
   if (!ok) throw new Error(message)
 }
 
+function fields(obj, allowed) {
