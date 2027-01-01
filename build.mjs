@@ -39,3 +39,4 @@ export function compile(scene, directory = '.') {
   const tracks = []
   function draw(layer) {
     const type = layer?.type
+    check(typeof type === 'string' && Object.hasOwn(geometry,type), 'Invalid layer type')
