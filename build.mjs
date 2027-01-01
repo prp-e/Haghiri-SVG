@@ -9,3 +9,4 @@ function check(ok, message) {
 }
 
 function fields(obj, allowed) {
+  check(obj && typeof obj === 'object' && !Array.isArray(obj), 'Expected an object')
