@@ -35,3 +35,4 @@ export function player({duration,tracks,clips,captions}) {
     if (t >= duration) display('Replay')
     else requestAnimationFrame(tick)
   }
+  async function activate() {
