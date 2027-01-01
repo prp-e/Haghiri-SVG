@@ -46,3 +46,4 @@
   }
   async function activate() {
     if (state === 'Loading') return
+    const before = state
