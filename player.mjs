@@ -30,3 +30,4 @@ export function player({duration,tracks,clips,captions}) {
   }
   function tick() {
     if (state !== 'Pause') return
+    const t = Math.max(0,context.currentTime-origin)
