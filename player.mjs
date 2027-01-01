@@ -20,3 +20,4 @@ export function player({duration,tracks,clips,captions}) {
         if (j === 0) return frames[0][1]
         const [a,x] = frames[j-1], [b,y] = frames[j]
         return x + (y-x)*(t-a)/(b-a)
+      }
