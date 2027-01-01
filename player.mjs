@@ -53,3 +53,4 @@ export function player({duration,tracks,clips,captions}) {
             const bytes = Uint8Array.from(atob(c.data), ch => ch.charCodeAt(0))
             c.buffer = await context.decodeAudioData(bytes.buffer)
           }
+        }))
