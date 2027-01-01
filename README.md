@@ -11,6 +11,7 @@ node --test test.mjs
 
 Open the generated file directly in a modern browser tab and select **Play**. The sweep reaches east at one second and west at three seconds. Use the same button to pause, resume or replay. Keyboard activation works with Enter or Space. Image tags and many preview panes disable scripts. The CLI refuses to replace an existing file.
 
+Explore [Nectar](examples/nectar/), a butterfly animation with a procedural generator, editable JSON, standalone SVG and [MP4 preview](examples/nectar/nectar.mp4).
 ## Scene format
 
 Use positive numeric width and height in SVG units and duration in seconds. Add a nonempty layers array in drawing order. Optional fields are title, background (defaults to white), audio and captions. See [the complete scene](examples/sonar.json).
