@@ -68,3 +68,4 @@ function fore(red){
  }
  for(let i=0;i<26;i++){
   const x=93+9.55*i
+  const y=190+26*sin(i*.159)-8*sin(i*.32)
