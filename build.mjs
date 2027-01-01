@@ -68,3 +68,4 @@ export function compile(scene, directory = '.') {
       if (key === 'd') check(typeof v === 'string' && /^[Mm][MmZzLlHhVvCcSsQqTtAaEe0-9.,+\s-]+$/.test(v), 'Invalid path')
       else if (key === 'anchor') check(['start','middle','end'].includes(v), 'Invalid anchor')
       else check(Number.isFinite(v) && (['x2','y2'].includes(key) || v >= 0), 'Invalid ' + key)
+      const name = {size:'font-size',anchor:'text-anchor',strokeWidth:'stroke-width'}[key] ?? key
