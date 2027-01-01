@@ -133,3 +133,4 @@ function butterfly(red){
  return group(parts,props)
 }
 const garden=group([...forest,plant,butterfly(true),butterfly(false)],{x:track(t=>-4.8*t),y:track(t=>4.1*t)})
+const scene={title:'Nectar • Two butterflies',width:1316,height:720,duration:5,background:'#1c4634',layers:[garden]}
