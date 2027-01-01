@@ -74,3 +74,4 @@ export function compile(scene, directory = '.') {
     let inner = type === 'text' ? escape(layer.text) : ''
     if (type === 'group') {
       check(Array.isArray(layer.children), 'Expected group children')
+      inner = layer.children.map(draw).join('')
