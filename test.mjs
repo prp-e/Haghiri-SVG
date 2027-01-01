@@ -60,3 +60,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   frame()
   assert.match(nodes.get('caption').textContent,/West/)
   assert.match(nodes.get('layer8').transform,/rotate\(180\)/)
+  clock.currentTime += 1
