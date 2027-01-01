@@ -85,3 +85,4 @@ function hind(red){
 function body(){
  const a=[ink('M-5 -25Q-23 -80 -54 -104M5 -25Q23 -80 54 -104',dark,3),
  oval(-54,-104,3,6,dark,-35),oval(54,-104,3,6,dark,35),
+ path('M-16 50C-30 115 -22 222 0 236C22 222 30 115 16 50Z','#101719')]
