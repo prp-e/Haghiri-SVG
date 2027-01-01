@@ -45,3 +45,4 @@
     else requestAnimationFrame(tick)
   }
   async function activate() {
+    if (state === 'Loading') return
