@@ -34,3 +34,4 @@ export function player({duration,tracks,clips,captions}) {
     paint(Math.min(t,duration))
     if (t >= duration) display('Replay')
     else requestAnimationFrame(tick)
+  }
