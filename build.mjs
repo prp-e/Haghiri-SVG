@@ -102,3 +102,4 @@ export function compile(scene, directory = '.') {
     }
     check(Number.isFinite(c.frequency) && c.frequency >= 20 && c.frequency <= 20000, 'Invalid frequency')
     check(Number.isFinite(c.length) && c.length > 0 && at + c.length <= duration + 1e-9, 'Invalid sound length')
+    return {...c,at,gain}
