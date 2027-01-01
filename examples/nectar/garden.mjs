@@ -118,3 +118,4 @@ function butterfly(red){
  }
  parts.push(body())
  const drift=t=>smooth((t-3.76)/.75)
+ const rise=t=>Math.max(0,(t-4.05)/.95)**2
