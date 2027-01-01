@@ -5,3 +5,4 @@
 Two butterflies hover over a flower cluster and take flight in this silent five-second scene. The MP4 shows the animation at 1316 × 720 and 30 fps. For interactive playback, download the SVG, open it directly in a browser tab and press **Play**. GitHub previews may disable scripting.
 
 ## Rebuild locally
+
