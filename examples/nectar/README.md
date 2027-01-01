@@ -14,3 +14,4 @@ node build.mjs examples/nectar/nectar.json preview.svg
 
 To regenerate the JSON without overwriting the checked-in scene, use a new working directory.
 
+```sh
