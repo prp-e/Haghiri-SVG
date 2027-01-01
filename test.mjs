@@ -47,3 +47,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
     resume() {}
     createGain() {
       return {gain:{setValueAtTime(){},linearRampToValueAtTime(){},exponentialRampToValueAtTime(){}},connect(){}}
+    }
