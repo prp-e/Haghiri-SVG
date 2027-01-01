@@ -15,3 +15,4 @@
   const label = get('label')
   let context, origin, state = 'Play'
   function display(name) {
+    state = name
