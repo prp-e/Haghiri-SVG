@@ -48,3 +48,4 @@ const dark='#111719', cream='#ebd5ac'
 function fore(red){
  const base=red?'#cc1649':'#e38a33', bright=red?'#f8345c':'#ffac48', low=red?'#a91545':'#c36923'
  const shapes=[
+ path('M0 0C76 -22 168 -7 257 66C308 108 374 207 332 211C310 216 288 205 251 214C198 228 132 242 81 204C44 177 25 91 0 0Z',dark),
