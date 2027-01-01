@@ -24,3 +24,4 @@ test('reject invalid timing, attributes, paths and unknown properties', () => {
   for (const patch of [
     {duration:0}, {audio:[{at:4,frequency:400,length:1}]},
     {layers:[{type:'circle',r:5,x:[[1,0],[1,2]]}]},
+    {layers:[{type:'path',d:'M0 0" onclick="alert(1)'}]},
