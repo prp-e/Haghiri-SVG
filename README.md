@@ -17,3 +17,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 
 | Layer type | Geometry in local coordinates |
 | --- | --- |
+| group | children array with local origin at (0,0) |
