@@ -16,3 +16,4 @@
         {"type":"line","x2":185,"y2":0,"stroke":"#81ffd6","strokeWidth":3}
       ]},
       {"type":"circle","r":5,"fill":"#81ffd6"},
+      {"type":"group","x":140,"opacity":[[0,0],[0.99,0],[1,1],[2.5,0]],"stroke":"#ffb978","children":[
