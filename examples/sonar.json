@@ -17,3 +17,4 @@
       ]},
       {"type":"circle","r":5,"fill":"#81ffd6"},
       {"type":"group","x":140,"opacity":[[0,0],[0.99,0],[1,1],[2.5,0]],"stroke":"#ffb978","children":[
+        {"type":"circle","r":6,"fill":"#ffb978"},
