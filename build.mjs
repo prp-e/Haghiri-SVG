@@ -77,3 +77,4 @@ export function compile(scene, directory = '.') {
       inner = layer.children.map(draw).join('')
     }
     return '<' + tag + attrs + '>' + inner + '</' + tag + '>'
+  }
