@@ -15,3 +15,4 @@ test('compile a deterministic single document', () => {
 test('keep markup and CDATA terminators inside text', () => {
   const text = ']]></script><script>alert(1)</script>'
   const svg = compile({...scene,layers:[{type:'text',text}],captions:[{start:0,end:1,text}]})
+  assert.equal(svg.split('<script>').length,2)
