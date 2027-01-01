@@ -74,3 +74,4 @@ export function player({duration,tracks,clips,captions}) {
         }
       }
       display('Pause')
+      tick()
