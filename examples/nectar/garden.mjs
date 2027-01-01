@@ -35,3 +35,4 @@ function bloom(s){
   p.push(oval(19*sin(a)-3,-19*cos(a)-4,7,9,'#ff7869',k*72,.66))
   p.push(oval(9*sin(a),-9*cos(a),2.8,6,'#ffac21',k*72))
  }
+ p.push(oval(0,0,5,5,'#ffda50'))
