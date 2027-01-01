@@ -4,3 +4,4 @@ const {sin,cos,PI,exp}=Math, tau=2*PI
 let seed=88189
 function rand(){seed=seed*16807%2147483647;return seed/2147483647}
 const round=n=>Math.round(n*1000)/1000
+const group=(children,props={})=>({type:'group',...props,children})
