@@ -12,3 +12,4 @@ export function player({duration,tracks,clips,captions}) {
   }
   function paint(t) {
     tracks.forEach((track,i) => {
+      function sample(key, fallback = 0) {
