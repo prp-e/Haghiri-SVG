@@ -43,3 +43,4 @@
     paint(Math.min(t,duration))
     if (t >= duration) display('Replay')
     else requestAnimationFrame(tick)
+  }
