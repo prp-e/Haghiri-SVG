@@ -85,3 +85,4 @@ export function compile(scene, directory = '.') {
     check(within(c.start) && within(c.end) && c.start >= end && c.end > c.start, 'Invalid or overlapping captions')
     escape(c.text)
     end = c.end
+  }
