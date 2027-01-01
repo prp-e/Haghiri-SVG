@@ -121,3 +121,4 @@ function butterfly(red){
  const rise=t=>Math.max(0,(t-4.05)/.95)**2
  const props=red?{
   scale:1.04,
+  x:track(t=>1190+32*sin(4*t)-61*sin(1.7*t)+245*drift(t)),
