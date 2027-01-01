@@ -54,3 +54,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   }
   const script = compile(scene).split('<![CDATA[')[1].split(']]>')[0]
   runInNewContext(script,{document,AudioContext,requestAnimationFrame(fn){ frame = fn }})
+  await nodes.get('control').click()
