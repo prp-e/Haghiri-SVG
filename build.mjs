@@ -13,3 +13,4 @@ function fields(obj, allowed) {
   for (const key of Object.keys(obj)) check(allowed.includes(key), 'Unknown field ' + key)
 }
 
+function escape(value) {
