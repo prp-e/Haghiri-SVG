@@ -29,3 +29,4 @@ test('reject invalid timing, attributes, paths and unknown properties', () => {
     {captions:[{start:1,end:3,text:'a'},{start:2,end:4,text:'b'}]},
     {audio:[{file:'/outside.wav'}]}, {unexpected:1}
   ]) assert.throws(() => compile({...scene,...patch}))
+})
