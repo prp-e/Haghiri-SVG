@@ -56,3 +56,4 @@ export function player({duration,tracks,clips,captions}) {
         }))
         origin = context.currentTime + 0.08
         for (const c of clips) {
+          const start = origin + c.at
