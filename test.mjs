@@ -44,3 +44,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   const starts = []
   class AudioContext {
     constructor() { clock = this; this.currentTime = 10 }
+    resume() {}
