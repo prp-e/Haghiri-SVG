@@ -48,3 +48,4 @@
     if (state === 'Loading') return
     const before = state
     display('Loading')
+    try {
