@@ -35,3 +35,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   const nodes = new Map()
   const document = {getElementById(id) {
     if (!nodes.has(id)) nodes.set(id,{
+      setAttribute(k,v) { this[k] = v },
