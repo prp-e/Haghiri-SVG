@@ -13,3 +13,4 @@ test('compile a deterministic single document', () => {
 })
 
 test('keep markup and CDATA terminators inside text', () => {
+  const text = ']]></script><script>alert(1)</script>'
