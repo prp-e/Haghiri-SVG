@@ -45,3 +45,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0�
 
 Use browser-decodable RIFF WAV recordings under the scene directory. PCM WAV is recommended. The complete file is embedded as base64, including any metadata. Only share recordings you intend to distribute. The browser decodes clips before starting playback. Large recordings increase file size and memory use.
 
+An audio cue takes either file or frequency in Hz (20–20000) with a positive length in seconds. Default at is zero and default gain is 0.25 (range 0–1). Tones decay exponentially and must fit the scene. WAVs stop at the scene boundary. Overlapping cues mix, so reserve headroom. Captions must be ordered and non-overlapping. Each is a single line visible from start inclusive to end exclusive.
