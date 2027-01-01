@@ -122,3 +122,4 @@ export function compile(scene, directory = '.') {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
+    const [, , input, output] = process.argv
