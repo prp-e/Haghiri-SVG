@@ -12,3 +12,4 @@ test('compile a deterministic single document', () => {
   assert.match(svg,/role="button"/)
 })
 
+test('keep markup and CDATA terminators inside text', () => {
