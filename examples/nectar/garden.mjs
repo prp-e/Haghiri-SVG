@@ -47,3 +47,4 @@ const plant=group([ink('M-180 130Q-33 27 0 0Q30 -130 75 -344','#73964b',13),...b
 const dark='#111719', cream='#ebd5ac'
 function fore(red){
  const base=red?'#cc1649':'#e38a33', bright=red?'#f8345c':'#ffac48', low=red?'#a91545':'#c36923'
+ const shapes=[
