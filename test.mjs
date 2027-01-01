@@ -8,3 +8,4 @@ const scene = JSON.parse(readFileSync(new URL('examples/sonar.json',import.meta.
 test('compile a deterministic single document', () => {
   const svg = compile(scene)
   assert.equal(svg,compile(scene))
+  assert.doesNotMatch(svg,/href=|fetch\(/)
