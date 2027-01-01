@@ -42,3 +42,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   }}
   let frame, clock
   const starts = []
+  class AudioContext {
