@@ -96,3 +96,4 @@ export function compile(scene, directory = '.') {
       const file = realpathSync(resolve(base,c.file))
       const rel = relative(base,file)
       check(!rel.startsWith('..') && !isAbsolute(rel), 'WAV outside scene directory')
+      const data = readFileSync(file)
