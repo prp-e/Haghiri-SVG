@@ -83,3 +83,4 @@ function hind(red){
  return group(parts)
 }
 function body(){
+ const a=[ink('M-5 -25Q-23 -80 -54 -104M5 -25Q23 -80 54 -104',dark,3),
