@@ -7,3 +7,4 @@ export function player({duration,tracks,clips,captions}) {
   let context, origin, state = 'Play'
   function display(name) {
     state = name
+    label.textContent = name
