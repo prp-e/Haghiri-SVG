@@ -120,3 +120,4 @@ function butterfly(red){
  const drift=t=>smooth((t-3.76)/.75)
  const rise=t=>Math.max(0,(t-4.05)/.95)**2
  const props=red?{
+  scale:1.04,
