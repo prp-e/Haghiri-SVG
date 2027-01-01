@@ -58,3 +58,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   assert.deepEqual(starts,[11.08,13.08])
   clock.currentTime = starts[1]
   frame()
+  assert.match(nodes.get('caption').textContent,/West/)
