@@ -8,3 +8,4 @@ Two butterflies hover over a flower cluster and take flight in this silent five-
 
 Run these commands from the repository root with Node.js 20 or newer. The compiler requires a fresh output filename.
 
+```sh
