@@ -27,3 +27,4 @@ leaf(745,729,54,2.1,'#416f51')
 leaf(595,655,-136,2,'#306345')
 leaf(1230,520,172,1.5,'#28553e')
 const branches=[],flowers=[]
+function bloom(s){
