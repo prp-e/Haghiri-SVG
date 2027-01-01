@@ -69,3 +69,4 @@ export function player({duration,tracks,clips,captions}) {
             level.gain.exponentialRampToValueAtTime(.00001,start+c.length)
           }
           source.connect(level).connect(context.destination)
+          source.start(start)
