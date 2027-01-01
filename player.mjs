@@ -77,3 +77,4 @@ export function player({duration,tracks,clips,captions}) {
       tick()
     } catch (error) {
       console.error(error)
+      await context?.close()
