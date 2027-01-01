@@ -131,3 +131,4 @@ function butterfly(red){
   rotate:track(t=>2*sin(t*3)-8*exp(-(((t-1.75)/.22)**2))-21*smooth((t-3.55)/1.01)-9*rise(t))
  }
  return group(parts,props)
+}
