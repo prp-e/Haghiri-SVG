@@ -16,3 +16,4 @@ To regenerate the JSON without overwriting the checked-in scene, use a new worki
 
 ```sh
 mkdir nectar-preview
+cd nectar-preview
