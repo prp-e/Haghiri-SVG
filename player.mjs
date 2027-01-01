@@ -79,3 +79,4 @@ export function player({duration,tracks,clips,captions}) {
       console.error(error)
       await context?.close()
       context = null
+      display('Retry audio')
