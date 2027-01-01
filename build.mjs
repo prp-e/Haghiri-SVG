@@ -112,3 +112,4 @@ export function compile(scene, directory = '.') {
 <text id="caption" x="50%" y="87%" text-anchor="middle" font-size="${height/21}" fill="white" stroke="black" stroke-width="${height/110}" paint-order="stroke"/>
 <g id="control" role="button" tabindex="0" cursor="pointer" transform="translate(${width*.025} ${height*.92}) scale(${Math.min(height/500,width/1200)})">
 <rect width="166" height="32" rx="16" fill="#101828" stroke="#ffffff"/>
+<text id="label" x="83" y="22" font-size="16" fill="white" text-anchor="middle">Play</text>
