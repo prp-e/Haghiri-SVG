@@ -19,3 +19,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 | --- | --- |
 | group | children array with local origin at (0,0) |
 | circle | r |
+| ellipse | rx, ry |
