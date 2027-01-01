@@ -19,3 +19,4 @@ test('keep markup and CDATA terminators inside text', () => {
   assert.equal(svg.split(']]>').length,2)
   assert.match(svg,/&lt;script&gt;/)
 })
+
