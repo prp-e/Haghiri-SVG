@@ -118,3 +118,4 @@ export function compile(scene, directory = '.') {
 (${player})(${config})
 ]]></script>
 </svg>\n`
+}
