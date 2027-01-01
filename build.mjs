@@ -29,3 +29,4 @@ const geometry = {
 }
 const motion = ['x','y','rotate','scale','scaleX','scaleY','opacity']
 
+export function compile(scene, directory = '.') {
