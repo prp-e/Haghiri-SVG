@@ -78,3 +78,4 @@ function hind(red){
  for(let j=0;j<6;j++){
   const x=42+j*20,y=260+23*sin(.73*j)-j*4
   parts.push(path('M26 86Q'+(x-14)+' 160 '+(x-10)+' '+y+'q10 19 19 -2Q'+(x+17)+' 186 26 86Z',red?(j===1?'#f7d15d':'#bd1a49'):(j%2?'#f39833':'#cc7129')))
+ }
