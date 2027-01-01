@@ -38,3 +38,4 @@ export function compile(scene, directory = '.') {
   const within = t => Number.isFinite(t) && t >= 0 && t <= duration
   const tracks = []
   function draw(layer) {
+    const type = layer?.type
