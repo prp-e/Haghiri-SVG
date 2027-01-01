@@ -75,3 +75,4 @@ export function compile(scene, directory = '.') {
     if (type === 'group') {
       check(Array.isArray(layer.children), 'Expected group children')
       inner = layer.children.map(draw).join('')
+    }
