@@ -14,3 +14,4 @@ Open the generated file directly in a modern browser tab and select **Play**. Th
 ## Scene format
 
 Use positive numeric width and height in SVG units and duration in seconds. Add a nonempty layers array in drawing order. Optional fields are title, background (defaults to white), audio and captions. See [the complete scene](examples/sonar.json).
+
