@@ -36,3 +36,4 @@ function bloom(s){
   p.push(oval(9*sin(a),-9*cos(a),2.8,6,'#ffac21',k*72))
  }
  p.push(oval(0,0,5,5,'#ffda50'))
+ return group(p,{scale:s,rotate:rand()*72})
