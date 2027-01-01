@@ -90,3 +90,4 @@ export function player({duration,tracks,clips,captions}) {
     }
   })
   paint(0)
+  display('Play')
