@@ -117,3 +117,4 @@ function butterfly(red){
   parts.push(group([hinge],{x:s*9,y:back?6:0,scaleX:s}))
  }
  parts.push(body())
+ const drift=t=>smooth((t-3.76)/.75)
