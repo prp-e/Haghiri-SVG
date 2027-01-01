@@ -72,3 +72,4 @@ export function compile(scene, directory = '.') {
       attrs += ' ' + name + '="' + v + '"'
     }
     let inner = type === 'text' ? escape(layer.text) : ''
+    if (type === 'group') {
