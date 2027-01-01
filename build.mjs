@@ -41,3 +41,4 @@ export function compile(scene, directory = '.') {
     const type = layer?.type
     check(typeof type === 'string' && Object.hasOwn(geometry,type), 'Invalid layer type')
     fields(layer, ['type','fill','stroke','strokeWidth',...motion,...geometry[type],...(type === 'group' ? ['children'] : [])])
+    const track = {}
