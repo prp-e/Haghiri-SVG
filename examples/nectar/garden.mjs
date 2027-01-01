@@ -74,3 +74,4 @@ function fore(red){
  return group(shapes)
 }
 function hind(red){
+ const parts=[path('M1 7C66 17 206 112 175 237C166 273 170 295 134 306C55 326 23 281 14 212Q4 143 1 7Z','#101618')]
