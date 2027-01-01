@@ -92,3 +92,4 @@ export function compile(scene, directory = '.') {
     check(within(at) && at < duration && Number.isFinite(gain) && gain >= 0 && gain <= 1, 'Invalid audio cue')
     if ('file' in c) {
       const base = realpathSync(directory)
+      check(typeof c.file === 'string' && !isAbsolute(c.file) && /\.wav$/i.test(c.file), 'Expected relative WAV path')
