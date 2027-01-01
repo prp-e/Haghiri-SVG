@@ -17,3 +17,4 @@ export function player({duration,tracks,clips,captions}) {
         if (!frames) return fallback
         const j = frames.findIndex(([time]) => time >= t)
         if (j < 0) return frames[frames.length-1][1]
+        if (j === 0) return frames[0][1]
