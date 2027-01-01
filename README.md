@@ -41,3 +41,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0â
   ],
   "captions": [{"start":0,"end":1.5,"text":"First contact"}]
 }
+```
