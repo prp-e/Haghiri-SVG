@@ -97,3 +97,4 @@
       event.preventDefault()
       if (!event.repeat) activate()
     }
+  })
