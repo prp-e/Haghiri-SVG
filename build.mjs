@@ -107,3 +107,4 @@ export function compile(scene, directory = '.') {
   const config = JSON.stringify({duration,tracks,clips,captions}).replaceAll('<','\\u003c').replaceAll('>','\\u003e')
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" font-family="sans-serif">
 <title>${escape(scene.title ?? 'Haghiri SVG')}</title>
+<rect width="100%" height="100%" fill="${color(scene.background ?? '#ffffff')}"/>
