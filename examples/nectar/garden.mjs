@@ -67,3 +67,4 @@ function fore(red){
   shapes.push(oval(x,y,r,r*1.55,cream,a))
  }
  for(let i=0;i<26;i++){
+  const x=93+9.55*i
