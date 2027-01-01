@@ -46,3 +46,4 @@ export function player({duration,tracks,clips,captions}) {
         return
       }
       context ??= new AudioContext()
+      await context.resume()
