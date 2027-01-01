@@ -5,3 +5,4 @@ export function player({duration,tracks,clips,captions}) {
   const button = get('control')
   const label = get('label')
   let context, origin, state = 'Play'
+  function display(name) {
