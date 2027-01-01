@@ -44,3 +44,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0â
 ```
 
 Use browser-decodable RIFF WAV recordings under the scene directory. PCM WAV is recommended. The complete file is embedded as base64, including any metadata. Only share recordings you intend to distribute. The browser decodes clips before starting playback. Large recordings increase file size and memory use.
+
