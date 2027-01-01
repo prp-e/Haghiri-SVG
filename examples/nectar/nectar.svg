@@ -49,3 +49,4 @@
     const before = state
     display('Loading')
     try {
+      if (before === 'Pause') {
