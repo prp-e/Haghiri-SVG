@@ -28,3 +28,4 @@ leaf(595,655,-136,2,'#306345')
 leaf(1230,520,172,1.5,'#28553e')
 const branches=[],flowers=[]
 function bloom(s){
+ const p=[oval(1,5,31,26,'#681a33',0,.37)]
