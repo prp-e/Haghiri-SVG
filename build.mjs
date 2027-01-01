@@ -123,3 +123,4 @@ export function compile(scene, directory = '.') {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
     const [, , input, output] = process.argv
+    check(input && output && /\.svg$/i.test(output), 'Usage: node build.mjs scene.json output.svg')
