@@ -119,3 +119,4 @@ export function compile(scene, directory = '.') {
 ]]></script>
 </svg>\n`
 }
+
