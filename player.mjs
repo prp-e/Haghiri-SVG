@@ -88,3 +88,4 @@ export function player({duration,tracks,clips,captions}) {
       event.preventDefault()
       if (!event.repeat) activate()
     }
+  })
