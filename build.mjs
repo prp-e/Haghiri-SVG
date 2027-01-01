@@ -22,3 +22,4 @@ function color(value) {
   check(/^(none|#[a-f0-9]{3}|#[a-f0-9]{6})$/i.test(String(value)) && typeof value === 'string', 'Expected hex color or none')
   return value
 }
+
