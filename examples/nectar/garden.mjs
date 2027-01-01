@@ -37,3 +37,4 @@ function bloom(s){
  }
  p.push(oval(0,0,5,5,'#ffda50'))
  return group(p,{scale:s,rotate:rand()*72})
+}
