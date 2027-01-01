@@ -36,3 +36,4 @@ export function player({duration,tracks,clips,captions}) {
     else requestAnimationFrame(tick)
   }
   async function activate() {
+    if (state === 'Loading') return
