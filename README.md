@@ -23,3 +23,4 @@ Use positive numeric width and height in SVG units and duration in seconds. Add 
 | rect | width, height, optional rx |
 | line | x2, y2 from the origin |
 | path | d string starting with M or m |
+| text | text string, optional size and anchor (start, middle or end) |
