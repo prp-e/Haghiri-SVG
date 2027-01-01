@@ -38,3 +38,4 @@ Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0â
   "audio": [
     {"file":"voice.wav","at":0,"gain":0.8},
     {"frequency":840,"at":1,"length":0.4,"gain":0.1}
+  ],
