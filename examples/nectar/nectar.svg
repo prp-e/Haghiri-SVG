@@ -96,3 +96,4 @@
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault()
       if (!event.repeat) activate()
+    }
