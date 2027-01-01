@@ -61,3 +61,4 @@ export function player({duration,tracks,clips,captions}) {
           const level = context.createGain()
           if (c.buffer) {
             source.buffer = c.buffer
+            level.gain.value = c.gain
