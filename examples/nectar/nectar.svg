@@ -56,3 +56,4 @@
       }
       context ??= new AudioContext()
       await context.resume()
+      if (before !== 'Resume') {
