@@ -9,3 +9,4 @@
 </g>
 <script><![CDATA[
 (function player({duration,tracks,clips,captions}) {
+  const get = id => document.getElementById(id)
