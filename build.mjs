@@ -58,3 +58,4 @@ export function compile(scene, directory = '.') {
     }
     const id = tracks.push(track) - 1
     const tag = type === 'group' ? 'g' : type
+    let attrs = ' id="layer' + id + '"'
