@@ -30,3 +30,4 @@ Use fill, stroke and strokeWidth for styling. Colors accept three or six hexadec
 ### Motion
 
 Each layer accepts x, y, rotate (degrees), scale, scaleX, scaleY and opacity (0–1). Use a number or a list of [seconds, value] pairs in strictly increasing time order. Values interpolate linearly and hold outside the keyed interval. Scale is applied first, followed by rotation around local zero and translation. Nest a shape inside a group to put the pivot at a hinge.
+
