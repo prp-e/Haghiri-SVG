@@ -15,3 +15,4 @@
         {"type":"path","d":"M0 0L160 -92A185 185 0 0 1 185 0Z","fill":"#54d9bc","stroke":"none","opacity":0.14},
         {"type":"line","x2":185,"y2":0,"stroke":"#81ffd6","strokeWidth":3}
       ]},
+      {"type":"circle","r":5,"fill":"#81ffd6"},
