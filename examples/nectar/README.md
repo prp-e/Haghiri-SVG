@@ -19,3 +19,4 @@ mkdir nectar-preview
 cd nectar-preview
 node ../examples/nectar/garden.mjs
 node ../build.mjs nectar.json preview.svg
+```
