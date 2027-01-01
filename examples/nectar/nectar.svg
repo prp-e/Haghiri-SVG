@@ -52,3 +52,4 @@
       if (before === 'Pause') {
         await context.suspend()
         display('Resume')
+        return
