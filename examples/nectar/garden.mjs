@@ -52,3 +52,4 @@ function fore(red){
  path('M12 7Q85 -2 149 29C131 58 106 55 77 41Z',base),
  path('M22 9Q84 7 145 29Q105 21 91 32Z',bright,{opacity:.54}),
  path('M17 18Q60 45 66 54C70 68 73 163 52 140Q36 118 17 18Z',base),
+ path('M72 54Q93 56 99 67C111 99 116 164 94 155Q74 148 72 54Z',bright),
