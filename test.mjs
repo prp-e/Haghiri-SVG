@@ -6,3 +6,4 @@ import {compile} from './build.mjs'
 
 const scene = JSON.parse(readFileSync(new URL('examples/sonar.json',import.meta.url)))
 test('compile a deterministic single document', () => {
+  const svg = compile(scene)
