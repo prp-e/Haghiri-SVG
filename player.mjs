@@ -89,3 +89,4 @@ export function player({duration,tracks,clips,captions}) {
       if (!event.repeat) activate()
     }
   })
+  paint(0)
