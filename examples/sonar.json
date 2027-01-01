@@ -6,3 +6,4 @@
     {"type":"text","x":42,"y":54,"size":19,"fill":"#90ead7","text":"HYDROPHONE   /   04"},
     {"type":"text","x":918,"y":54,"anchor":"end","size":16,"fill":"#90ead7","text":"NORTH ATLANTIC"},
     {"type":"group","x":480,"y":246,"stroke":"#21505a","fill":"none","children":[
+      {"type":"circle","r":185},
