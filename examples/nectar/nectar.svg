@@ -20,3 +20,4 @@
     button.setAttribute('aria-label',name)
   }
   function paint(t) {
+    tracks.forEach((track,i) => {
