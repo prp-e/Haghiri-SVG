@@ -100,3 +100,4 @@ export function compile(scene, directory = '.') {
       check(data.toString('ascii',0,4) === 'RIFF' && data.toString('ascii',8,12) === 'WAVE', 'Invalid WAV header')
       return {at,gain,data:data.toString('base64')}
     }
+    check(Number.isFinite(c.frequency) && c.frequency >= 20 && c.frequency <= 20000, 'Invalid frequency')
