@@ -31,3 +31,4 @@ function bloom(s){
  const p=[oval(1,5,31,26,'#681a33',0,.37)]
  for(let k=0;k<5;k++){
   const a=tau*k/5
+  p.push(oval(15*sin(a),-15*cos(a),15,18,k%2?'#ef3541':'#d91f43',k*72))
