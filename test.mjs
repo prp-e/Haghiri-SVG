@@ -34,3 +34,4 @@ test('reject invalid timing, attributes, paths and unknown properties', () => {
 test('audio timestamps drive transforms and captions even after skipped frames', async () => {
   const nodes = new Map()
   const document = {getElementById(id) {
+    if (!nodes.has(id)) nodes.set(id,{
