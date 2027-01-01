@@ -41,3 +41,4 @@ export function player({duration,tracks,clips,captions}) {
     display('Loading')
     try {
       if (before === 'Pause') {
+        await context.suspend()
