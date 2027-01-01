@@ -49,3 +49,4 @@ export function player({duration,tracks,clips,captions}) {
       await context.resume()
       if (before !== 'Resume') {
         await Promise.all(clips.map(async c => {
+          if (c.data && !c.buffer) {
