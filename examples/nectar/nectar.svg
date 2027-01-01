@@ -66,3 +66,4 @@
         origin = context.currentTime + 0.08
         for (const c of clips) {
           const start = origin + c.at
+          const source = c.buffer ? context.createBufferSource() : context.createOscillator()
