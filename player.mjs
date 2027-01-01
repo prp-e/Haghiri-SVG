@@ -39,3 +39,4 @@ export function player({duration,tracks,clips,captions}) {
     if (state === 'Loading') return
     const before = state
     display('Loading')
+    try {
