@@ -32,3 +32,4 @@ const motion = ['x','y','rotate','scale','scaleX','scaleY','opacity']
 export function compile(scene, directory = '.') {
   fields(scene, ['title','width','height','duration','background','layers','audio','captions'])
   const {width, height, duration, layers, audio = [], captions = []} = scene
+  check([width,height,duration].every(v => Number.isFinite(v) && v > 0), 'Invalid dimensions or duration')
