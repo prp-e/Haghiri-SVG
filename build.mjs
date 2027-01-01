@@ -126,3 +126,4 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     check(input && output && /\.svg$/i.test(output), 'Usage: node build.mjs scene.json output.svg')
     const svg = compile(JSON.parse(readFileSync(input,'utf8')), dirname(input))
     writeFileSync(output,svg,{flag:'wx'})
+  } catch (e) {
