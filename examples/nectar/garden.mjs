@@ -70,3 +70,4 @@ function fore(red){
   const x=93+9.55*i
   const y=190+26*sin(i*.159)-8*sin(i*.32)
   shapes.push(oval(x,y,1.6+rand()*1.6,2.6+rand()*2,cream,30-i*2))
+ }
