@@ -17,3 +17,4 @@ test('keep markup and CDATA terminators inside text', () => {
   const svg = compile({...scene,layers:[{type:'text',text}],captions:[{start:0,end:1,text}]})
   assert.equal(svg.split('<script>').length,2)
   assert.equal(svg.split(']]>').length,2)
+  assert.match(svg,/&lt;script&gt;/)
