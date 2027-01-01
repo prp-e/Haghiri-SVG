@@ -21,3 +21,4 @@ export function player({duration,tracks,clips,captions}) {
         const [a,x] = frames[j-1], [b,y] = frames[j]
         return x + (y-x)*(t-a)/(b-a)
       }
+      const s = sample('scale',1)
