@@ -47,3 +47,4 @@ export function compile(scene, directory = '.') {
       const frames = Array.isArray(layer[key]) ? layer[key] : [[0,layer[key]]]
       let previous = -1
       check(frames.length, 'Empty track')
+      for (const pair of frames) {
