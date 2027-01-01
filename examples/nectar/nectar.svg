@@ -21,3 +21,4 @@
   }
   function paint(t) {
     tracks.forEach((track,i) => {
+      function sample(key, fallback = 0) {
