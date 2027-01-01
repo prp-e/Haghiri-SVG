@@ -60,3 +60,4 @@ export function player({duration,tracks,clips,captions}) {
           const source = c.buffer ? context.createBufferSource() : context.createOscillator()
           const level = context.createGain()
           if (c.buffer) {
+            source.buffer = c.buffer
