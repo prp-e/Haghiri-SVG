@@ -78,3 +78,4 @@ export function compile(scene, directory = '.') {
     }
     return '<' + tag + attrs + '>' + inner + '</' + tag + '>'
   }
+  const art = layers.map(draw).join('\n')
