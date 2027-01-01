@@ -99,3 +99,4 @@
     }
   })
   paint(0)
+  display('Play')
