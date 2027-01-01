@@ -64,3 +64,4 @@ export function compile(scene, directory = '.') {
       const v = layer[key]
       if (key === 'text') continue
       if (v === undefined && ['strokeWidth','size','anchor'].includes(key)) continue
+      if (v === undefined && key === 'rx' && type === 'rect') continue
