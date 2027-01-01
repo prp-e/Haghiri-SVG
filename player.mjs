@@ -50,3 +50,4 @@ export function player({duration,tracks,clips,captions}) {
       if (before !== 'Resume') {
         await Promise.all(clips.map(async c => {
           if (c.data && !c.buffer) {
+            const bytes = Uint8Array.from(atob(c.data), ch => ch.charCodeAt(0))
