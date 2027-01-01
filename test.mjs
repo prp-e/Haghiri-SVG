@@ -20,3 +20,4 @@ test('keep markup and CDATA terminators inside text', () => {
   assert.match(svg,/&lt;script&gt;/)
 })
 
+test('reject invalid timing, attributes, paths and unknown properties', () => {
