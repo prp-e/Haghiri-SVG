@@ -91,3 +91,4 @@
       display('Retry audio')
     }
   }
+  button.addEventListener('click',activate)
