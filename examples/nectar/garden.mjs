@@ -76,3 +76,4 @@ function fore(red){
 function hind(red){
  const parts=[path('M1 7C66 17 206 112 175 237C166 273 170 295 134 306C55 326 23 281 14 212Q4 143 1 7Z','#101618')]
  for(let j=0;j<6;j++){
+  const x=42+j*20,y=260+23*sin(.73*j)-j*4
