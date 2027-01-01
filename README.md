@@ -4,3 +4,4 @@ Compile a JSON scene into one interactive animated SVG with local audio, caption
 
 ## Try it
 
+```sh
