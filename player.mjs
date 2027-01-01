@@ -22,3 +22,4 @@ export function player({duration,tracks,clips,captions}) {
         return x + (y-x)*(t-a)/(b-a)
       }
       const s = sample('scale',1)
+      const transform = 'translate('+sample('x')+' '+sample('y')+') rotate('+sample('rotate')+') scale('+s*sample('scaleX',1)+' '+s*sample('scaleY',1)+')'
