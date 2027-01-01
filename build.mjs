@@ -71,3 +71,4 @@ export function compile(scene, directory = '.') {
       const name = {size:'font-size',anchor:'text-anchor',strokeWidth:'stroke-width'}[key] ?? key
       attrs += ' ' + name + '="' + v + '"'
     }
+    let inner = type === 'text' ? escape(layer.text) : ''
