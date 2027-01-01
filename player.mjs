@@ -14,3 +14,4 @@ export function player({duration,tracks,clips,captions}) {
     tracks.forEach((track,i) => {
       function sample(key, fallback = 0) {
         const frames = track[key]
+        if (!frames) return fallback
