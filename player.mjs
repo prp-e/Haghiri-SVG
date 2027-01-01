@@ -51,3 +51,4 @@ export function player({duration,tracks,clips,captions}) {
         await Promise.all(clips.map(async c => {
           if (c.data && !c.buffer) {
             const bytes = Uint8Array.from(atob(c.data), ch => ch.charCodeAt(0))
+            c.buffer = await context.decodeAudioData(bytes.buffer)
