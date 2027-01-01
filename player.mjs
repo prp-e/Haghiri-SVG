@@ -45,3 +45,4 @@ export function player({duration,tracks,clips,captions}) {
         display('Resume')
         return
       }
+      context ??= new AudioContext()
