@@ -54,3 +54,4 @@
         display('Resume')
         return
       }
+      context ??= new AudioContext()
