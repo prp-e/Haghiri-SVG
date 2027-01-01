@@ -26,3 +26,4 @@ test('reject invalid timing, attributes, paths and unknown properties', () => {
     {layers:[{type:'circle',r:5,x:[[1,0],[1,2]]}]},
     {layers:[{type:'path',d:'M0 0" onclick="alert(1)'}]},
     {layers:[{type:'text',text:'x',fill:'url(https://example.org)'}]},
+    {captions:[{start:1,end:3,text:'a'},{start:2,end:4,text:'b'}]},
