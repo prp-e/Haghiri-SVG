@@ -4,3 +4,4 @@ import {realpathSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import {player} from './player.mjs'
 
+function check(ok, message) {
