@@ -52,3 +52,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
       return {frequency:{}, connect(node){ return node }, start(t){ starts.push(t) },stop(){}}
     }
   }
+  const script = compile(scene).split('<![CDATA[')[1].split(']]>')[0]
