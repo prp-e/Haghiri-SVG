@@ -37,3 +37,4 @@ export function compile(scene, directory = '.') {
   check(Array.isArray(audio) && Array.isArray(captions), 'Expected cue arrays')
   const within = t => Number.isFinite(t) && t >= 0 && t <= duration
   const tracks = []
+  function draw(layer) {
