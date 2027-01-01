@@ -109,3 +109,4 @@ export function compile(scene, directory = '.') {
 <title>${escape(scene.title ?? 'Haghiri SVG')}</title>
 <rect width="100%" height="100%" fill="${color(scene.background ?? '#ffffff')}"/>
 <g stroke-linecap="round" stroke-linejoin="round">${art}</g>
+<text id="caption" x="50%" y="87%" text-anchor="middle" font-size="${height/21}" fill="white" stroke="black" stroke-width="${height/110}" paint-order="stroke"/>
