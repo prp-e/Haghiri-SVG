@@ -98,3 +98,4 @@
       if (!event.repeat) activate()
     }
   })
+  paint(0)
