@@ -63,3 +63,4 @@ export function player({duration,tracks,clips,captions}) {
             source.buffer = c.buffer
             level.gain.value = c.gain
           } else {
+            source.frequency.value = c.frequency
