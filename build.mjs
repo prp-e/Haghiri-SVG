@@ -60,3 +60,4 @@ export function compile(scene, directory = '.') {
     const tag = type === 'group' ? 'g' : type
     let attrs = ' id="layer' + id + '"'
     for (const key of ['fill','stroke']) if (key in layer) attrs += ' ' + key + '="' + color(layer[key]) + '"'
+    for (const key of [...geometry[type],'strokeWidth']) {
