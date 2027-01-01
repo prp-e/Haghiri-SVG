@@ -70,3 +70,4 @@ export function compile(scene, directory = '.') {
       else check(Number.isFinite(v) && (['x2','y2'].includes(key) || v >= 0), 'Invalid ' + key)
       const name = {size:'font-size',anchor:'text-anchor',strokeWidth:'stroke-width'}[key] ?? key
       attrs += ' ' + name + '="' + v + '"'
+    }
