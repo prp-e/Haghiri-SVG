@@ -2,3 +2,4 @@
 export function player({duration,tracks,clips,captions}) {
   const get = id => document.getElementById(id)
   const nodes = tracks.map((_,i) => get('layer'+i))
+  const button = get('control')
