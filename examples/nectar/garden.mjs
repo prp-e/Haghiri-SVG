@@ -116,3 +116,4 @@ function butterfly(red){
    scaleY:track(t=>(back?.89:1)-.13*phase(t))})
   parts.push(group([hinge],{x:s*9,y:back?6:0,scaleX:s}))
  }
+ parts.push(body())
