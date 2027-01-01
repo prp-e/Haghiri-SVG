@@ -1956,3 +1956,4 @@
           "rotate": 23,
           "children": [
             {
+              "type": "path",
