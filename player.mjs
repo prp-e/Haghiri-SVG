@@ -54,3 +54,4 @@ export function player({duration,tracks,clips,captions}) {
             c.buffer = await context.decodeAudioData(bytes.buffer)
           }
         }))
+        origin = context.currentTime + 0.08
