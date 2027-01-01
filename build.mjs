@@ -116,3 +116,4 @@ export function compile(scene, directory = '.') {
 </g>
 <script><![CDATA[
 (${player})(${config})
+]]></script>
