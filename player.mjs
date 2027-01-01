@@ -78,3 +78,4 @@ export function player({duration,tracks,clips,captions}) {
     } catch (error) {
       console.error(error)
       await context?.close()
+      context = null
