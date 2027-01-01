@@ -22,3 +22,4 @@ node ../build.mjs nectar.json preview.svg
 ```
 
 The generator writes nectar.json in the current directory. It uses a fixed random seed for foliage, mirrored wing groups and separate motion curves for each butterfly. Edit the fold function to change wingbeats or the flight tracks in butterfly to adjust takeoff. The MP4 is a pre-rendered preview and is independent of SVG playback.
+
