@@ -93,3 +93,4 @@ export function compile(scene, directory = '.') {
     if ('file' in c) {
       const base = realpathSync(directory)
       check(typeof c.file === 'string' && !isAbsolute(c.file) && /\.wav$/i.test(c.file), 'Expected relative WAV path')
+      const file = realpathSync(resolve(base,c.file))
