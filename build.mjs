@@ -49,3 +49,4 @@ export function compile(scene, directory = '.') {
       check(frames.length, 'Empty track')
       for (const pair of frames) {
         check(Array.isArray(pair) && pair.length === 2, 'Expected [seconds,value]')
+        const [t,v] = pair
