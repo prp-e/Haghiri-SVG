@@ -85,3 +85,4 @@
       display('Pause')
       tick()
     } catch (error) {
+      console.error(error)
