@@ -70,3 +70,4 @@ export function player({duration,tracks,clips,captions}) {
           }
           source.connect(level).connect(context.destination)
           source.start(start)
+          source.stop(Math.min(origin+duration,start+(c.length ?? c.buffer.duration)))
