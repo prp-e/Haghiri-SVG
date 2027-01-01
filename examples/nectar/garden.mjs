@@ -42,3 +42,4 @@ for(const [x,y,s] of [[385,153,1.06],[501,56,1.22],[625,105,1],[744,22,1.03],[82
  const a=x-622,b=y-652
  branches.push(ink('M0 0 Q'+round(a*.31-42)+' '+round(b*.72)+' '+a+' '+b,'#93a75f',3,.87))
  flowers.push(group([bloom(s)],{x:a,y:b}))
+}
