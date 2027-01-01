@@ -21,3 +21,4 @@
         {"type":"circle","r":10,"scale":[[1,1],[2.5,5]],"strokeWidth":1.4}
       ]},
       {"type":"group","x":-95,"opacity":[[0,0],[2.99,0],[3,1],[4,0]],"stroke":"#ffb978","children":[
+        {"type":"circle","r":6,"fill":"#ffb978"},
