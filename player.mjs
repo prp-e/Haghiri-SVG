@@ -83,3 +83,4 @@ export function player({duration,tracks,clips,captions}) {
     }
   }
   button.addEventListener('click',activate)
+  button.addEventListener('keydown',event => {
