@@ -11,3 +11,4 @@ const oval=(x,y,rx,ry,fill,rotate=0,opacity=1)=>({type:'ellipse',x,y,rx,ry,fill,
 const track=fn=>Array.from({length:151},(_,i)=>[round(i/30),round(fn(i/30))])
 const smooth=x=>x<=0?0:x>=1?1:x*x*(3-2*x)
 const forest=[]
+function leaf(x,y,angle,size,color){
