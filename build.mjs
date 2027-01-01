@@ -35,3 +35,4 @@ export function compile(scene, directory = '.') {
   check([width,height,duration].every(v => Number.isFinite(v) && v > 0), 'Invalid dimensions or duration')
   check(Array.isArray(layers) && layers.length, 'Expected layers')
   check(Array.isArray(audio) && Array.isArray(captions), 'Expected cue arrays')
+  const within = t => Number.isFinite(t) && t >= 0 && t <= duration
