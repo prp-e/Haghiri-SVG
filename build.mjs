@@ -44,3 +44,4 @@ export function compile(scene, directory = '.') {
     const track = {}
     for (const key of motion) {
       if (layer[key] === undefined) continue
+      const frames = Array.isArray(layer[key]) ? layer[key] : [[0,layer[key]]]
