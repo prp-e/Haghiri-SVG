@@ -63,3 +63,4 @@ export function compile(scene, directory = '.') {
     for (const key of [...geometry[type],'strokeWidth']) {
       const v = layer[key]
       if (key === 'text') continue
+      if (v === undefined && ['strokeWidth','size','anchor'].includes(key)) continue
