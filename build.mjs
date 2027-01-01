@@ -57,3 +57,4 @@ export function compile(scene, directory = '.') {
       track[key] = frames
     }
     const id = tracks.push(track) - 1
+    const tag = type === 'group' ? 'g' : type
