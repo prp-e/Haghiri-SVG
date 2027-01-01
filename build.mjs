@@ -55,3 +55,4 @@ export function compile(scene, directory = '.') {
         previous = t
       }
       track[key] = frames
+    }
