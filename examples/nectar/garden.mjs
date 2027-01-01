@@ -89,3 +89,4 @@ function body(){
  for(let j=0;j<8;j++){
   const y=81+j*17,w=18-j*1.15
   a.push(ink('M-'+w+' '+y+'q'+w+' 9 '+(2*w)+' 0','#34413c',2.8))
+ }
