@@ -7,3 +7,4 @@ const round=n=>Math.round(n*1000)/1000
 const group=(children,props={})=>({type:'group',...props,children})
 const path=(d,fill,props={})=>({type:'path',d,fill,...props})
 const ink=(d,stroke,strokeWidth,opacity=1)=>path(d,'none',{stroke,strokeWidth,opacity})
+const oval=(x,y,rx,ry,fill,rotate=0,opacity=1)=>({type:'ellipse',x,y,rx,ry,fill,rotate,opacity})
