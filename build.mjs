@@ -86,3 +86,4 @@ export function compile(scene, directory = '.') {
     escape(c.text)
     end = c.end
   }
+  const clips = audio.map(c => {
