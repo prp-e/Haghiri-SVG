@@ -9310,3 +9310,4 @@
               "scaleX": -1,
               "children": [
                 {
+                  "type": "group",
