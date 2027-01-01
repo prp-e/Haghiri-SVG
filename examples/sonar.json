@@ -8,3 +8,4 @@
     {"type":"group","x":480,"y":246,"stroke":"#21505a","fill":"none","children":[
       {"type":"circle","r":185},
       {"type":"circle","r":140},
+      {"type":"circle","r":95},
