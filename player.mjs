@@ -73,3 +73,4 @@ export function player({duration,tracks,clips,captions}) {
           source.stop(Math.min(origin+duration,start+(c.length ?? c.buffer.duration)))
         }
       }
+      display('Pause')
