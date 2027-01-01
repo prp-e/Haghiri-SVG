@@ -58,3 +58,4 @@ export function player({duration,tracks,clips,captions}) {
         for (const c of clips) {
           const start = origin + c.at
           const source = c.buffer ? context.createBufferSource() : context.createOscillator()
+          const level = context.createGain()
