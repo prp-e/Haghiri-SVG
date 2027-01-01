@@ -62,3 +62,4 @@ export function player({duration,tracks,clips,captions}) {
           if (c.buffer) {
             source.buffer = c.buffer
             level.gain.value = c.gain
+          } else {
