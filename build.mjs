@@ -81,3 +81,4 @@ export function compile(scene, directory = '.') {
   const art = layers.map(draw).join('\n')
   let end = 0
   for (const c of captions) {
+    fields(c,['start','end','text'])
