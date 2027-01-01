@@ -63,3 +63,4 @@ test('audio timestamps drive transforms and captions even after skipped frames',
   clock.currentTime += 1
   frame()
   assert.equal(nodes.get('label').textContent,'Replay')
+})
