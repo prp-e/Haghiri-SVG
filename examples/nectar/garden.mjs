@@ -98,3 +98,4 @@ function body(){
  return group(a)
 }
 function butterfly(red){
+ const parts=[]
