@@ -19,3 +19,4 @@ function leaf(x,y,angle,size,color){
  forest.push(group(detail,{x,y,scale:size,rotate:angle}))
 }
 for(let i=0;i<23;i++)leaf(rand()*1700-200,rand()*1050-130,rand()*360,1+rand()*1.6,['#204c37','#38694e','#2b5941','#18432f'][i%4])
+leaf(395,480,-62,2.2,'#47795c')
