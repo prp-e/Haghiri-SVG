@@ -21,3 +21,4 @@ test('keep markup and CDATA terminators inside text', () => {
 })
 
 test('reject invalid timing, attributes, paths and unknown properties', () => {
+  for (const patch of [
