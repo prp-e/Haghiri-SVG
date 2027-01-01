@@ -8,3 +8,4 @@ Compile a JSON scene into one interactive animated SVG with local audio, caption
 node build.mjs examples/sonar.json sonar.svg
 node --test test.mjs
 ```
+
