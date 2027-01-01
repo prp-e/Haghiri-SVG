@@ -10,3 +10,4 @@ export function player({duration,tracks,clips,captions}) {
     label.textContent = name
     button.setAttribute('aria-label',name)
   }
+  function paint(t) {
