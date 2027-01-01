@@ -129,3 +129,4 @@ function butterfly(red){
   x:track(t=>736+20*sin(2.8*t)-60*exp(-(((t-1.75)/.21)**2))-125*smooth((t-3.55)/.94)-482*rise(t)),
   y:track(t=>203-61*exp(-(((t-.26)/.14)**2))+16*sin(4*t)+32*smooth((t-3.63)/.5)-870*rise(t)+19*fold(t)),
   rotate:track(t=>2*sin(t*3)-8*exp(-(((t-1.75)/.22)**2))-21*smooth((t-3.55)/1.01)-9*rise(t))
+ }
