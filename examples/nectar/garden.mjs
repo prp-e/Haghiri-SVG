@@ -82,3 +82,4 @@ function hind(red){
  for(let j=0;j<16;j++)parts.push(oval(44+7*j,270+27*sin(j*.22)-j*.65,2.6,3.9,cream,27-j*3))
  return group(parts)
 }
+function body(){
