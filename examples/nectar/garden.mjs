@@ -111,3 +111,4 @@ function butterfly(red){
   const phase=t=>fold(t-(back?.048:0)+s*.006)
   const wing=back?hind(red):fore(red)
   const hinge=group([wing],{
+   rotate:track(t=>(back?-8:1)+(back?5:23)*phase(t)),
