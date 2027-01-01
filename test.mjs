@@ -10,3 +10,4 @@ test('compile a deterministic single document', () => {
   assert.equal(svg,compile(scene))
   assert.doesNotMatch(svg,/href=|fetch\(/)
   assert.match(svg,/role="button"/)
+})
