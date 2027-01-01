@@ -91,3 +91,4 @@ function body(){
   a.push(ink('M-'+w+' '+y+'q'+w+' 9 '+(2*w)+' 0','#34413c',2.8))
  }
  a.push(oval(0,23,28,54,'#0b1113'),oval(0,-24,24,24,dark),oval(0,12,10,36,'#1b2423'))
+ for(const s of [-1,1]){
