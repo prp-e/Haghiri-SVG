@@ -107,3 +107,4 @@ function butterfly(red){
    .045+.61*flick(.255,.132)+.22*flick(1.72,.14)+.41*flick(2.97,.145)+.045*sin(5*t)
   return rest*(1-takeoff)+(.29+.62*beat)*takeoff
  }
+ for(const back of [true,false])for(const s of [-1,1]){
