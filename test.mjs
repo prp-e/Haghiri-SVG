@@ -30,3 +30,4 @@ test('reject invalid timing, attributes, paths and unknown properties', () => {
     {audio:[{file:'/outside.wav'}]}, {unexpected:1}
   ]) assert.throws(() => compile({...scene,...patch}))
 })
+
