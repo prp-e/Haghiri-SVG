@@ -90,3 +90,4 @@ export function compile(scene, directory = '.') {
     fields(c, ['at','gain',...('file' in c ? ['file'] : ['frequency','length'])])
     const {at = 0, gain = 0.25} = c
     check(within(at) && at < duration && Number.isFinite(gain) && gain >= 0 && gain <= 1, 'Invalid audio cue')
+    if ('file' in c) {
