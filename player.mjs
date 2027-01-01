@@ -64,3 +64,4 @@ export function player({duration,tracks,clips,captions}) {
             level.gain.value = c.gain
           } else {
             source.frequency.value = c.frequency
+            level.gain.setValueAtTime(0,start)
