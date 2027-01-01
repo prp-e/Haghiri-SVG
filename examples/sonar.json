@@ -3,3 +3,4 @@
   "width": 960, "height": 540, "duration": 4,
   "background": "#071f29",
   "layers": [
+    {"type":"text","x":42,"y":54,"size":19,"fill":"#90ead7","text":"HYDROPHONE   /   04"},
